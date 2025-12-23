@@ -123,6 +123,10 @@ app_license = "mit"
 # permission_query_conditions = {
 # 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
 # }
+permission_query_conditions = {
+    "Purchase Request": "purchase_request_process.purchase_request_process.doctype.purchase_request.purchase_request.get_permission_query_conditions",
+}
+
 #
 # has_permission = {
 # 	"Event": "frappe.desk.doctype.event.event.has_permission",
